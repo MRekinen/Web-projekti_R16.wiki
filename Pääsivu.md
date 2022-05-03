@@ -10,9 +10,13 @@ sivustolle rakenteen sisältäen ylätunnisteen, alatunnisteen, navigaation ja
 yleisen ilmeen tavoitteena se, että sivuston yleisilme ja vakio-osat ovat samanlaisia eri sivuilla.
 
 3. KÄYTETYT SOVELLUKSET
+
 GitHUB (versiopohjien tallennus)
+
 HacknPlan (Scrum-ryhmätyöskentely ja tehtävien jakaminen)
+
 Visual Studio Code (HTML/JS/CSS)
+
 Photopea - online photo editor (logot)
 
 4. TYÖRYHMÄN JÄSENET
