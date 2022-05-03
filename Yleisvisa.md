@@ -7,7 +7,9 @@ Visan suurimmaksi ongelmaksi osoittautui toisen koodin integroiminen omaan pohja
 Sivuston luomiseen on siis käytetty seuraavanlaisia välineitä sekä toimintoja:
 
 HTML/CSS/JS: Visual Studio Code
+
 HTML:ään hyödynnetty: Bootstrap v5.1
+
 Käytetyt komponentit: Accordion sekä Navbar
 
 
