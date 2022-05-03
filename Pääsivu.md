@@ -13,6 +13,7 @@ yleisen ilmeen tavoitteena se, että sivuston yleisilme ja vakio-osat ovat saman
 GitHUB (versiopohjien tallennus)
 HacknPlan (Scrum-ryhmätyöskentely ja tehtävien jakaminen)
 Visual Studio Code (HTML/JS/CSS)
+Photopea - online photo editor (logot)
 
 4. TYÖRYHMÄN JÄSENET
 TIK22KM: Anni Tonttila, Jesse Ryynälä, Mikael Rekinen & Päivi Karhumaa
